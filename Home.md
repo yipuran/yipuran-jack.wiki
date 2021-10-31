@@ -41,6 +41,7 @@ JSONを読込み、JSON解析の主体となるJsonNode（ノード）を生成�
 |:--|
 |**public JsonNode readTree(String jsonstr)**|
 |**public JsonNode readTree(InputStream in)**|
+
 ObjectMapper の readTree をラップしている。更にJSONに誤りがある時の JsonProcessingException、JsonProcessingException は、throws 宣言がなく
 RuntimeException で throw するようになっている。
 
